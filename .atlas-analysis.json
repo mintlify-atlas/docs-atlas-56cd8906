@@ -1,0 +1,292 @@
+{
+  "projectType": "frontend",
+  "projectName": "Ethereum.org",
+  "projectDescription": "Official Ethereum community website built with Next.js, React, and TypeScript for blockchain education and resources.",
+  "theme": "palm",
+  "primaryColor": "#6C24DF",
+  "lightColor": "#945AF4",
+  "darkColor": "#561BB5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "what-is-ethereum",
+              "what-is-ether",
+              "ethereum-vs-bitcoin",
+              "history-and-founders"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/accounts",
+              "concepts/transactions",
+              "concepts/blocks",
+              "concepts/gas",
+              "concepts/ethereum-stack",
+              "concepts/networks"
+            ]
+          },
+          {
+            "group": "Smart Contracts",
+            "pages": [
+              "smart-contracts/overview",
+              "smart-contracts/anatomy",
+              "smart-contracts/languages",
+              "smart-contracts/frameworks",
+              "smart-contracts/testing",
+              "smart-contracts/deploying",
+              "smart-contracts/security"
+            ]
+          },
+          {
+            "group": "Developer Tools",
+            "pages": [
+              "tools/apis-overview",
+              "tools/backend-apis",
+              "tools/javascript-apis",
+              "tools/json-rpc",
+              "tools/ides",
+              "tools/oracles",
+              "tools/data-analytics"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/consensus-mechanisms",
+              "architecture/evm",
+              "architecture/nodes-and-clients",
+              "architecture/networking-layer",
+              "architecture/data-structures",
+              "architecture/mev"
+            ]
+          },
+          {
+            "group": "Scaling Solutions",
+            "pages": [
+              "scaling/overview",
+              "scaling/layer-2",
+              "scaling/optimistic-rollups",
+              "scaling/zk-rollups",
+              "scaling/state-channels",
+              "scaling/validium",
+              "scaling/bridges"
+            ]
+          },
+          {
+            "group": "Standards",
+            "pages": [
+              "standards/eips",
+              "standards/erc-20",
+              "standards/erc-721",
+              "standards/erc-1155",
+              "standards/token-standards"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Tutorials",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "tutorials/hello-world-smart-contract",
+              "tutorials/deploying-your-first-smart-contract",
+              "tutorials/calling-smart-contract-from-javascript",
+              "tutorials/hello-world-fullstack"
+            ]
+          },
+          {
+            "group": "Smart Contract Development",
+            "pages": [
+              "tutorials/erc20-annotated-code",
+              "tutorials/erc20-with-safety-rails",
+              "tutorials/erc-721-vyper-annotated-code",
+              "tutorials/downsizing-contracts",
+              "tutorials/smart-contract-security-tools"
+            ]
+          },
+          {
+            "group": "Web3 Integration",
+            "pages": [
+              "tutorials/creating-wagmi-ui",
+              "tutorials/ethereum-for-web2-auth",
+              "tutorials/eip-1271-smart-contract-signatures"
+            ]
+          },
+          {
+            "group": "Advanced Topics",
+            "pages": [
+              "tutorials/nft-minting",
+              "tutorials/erc721-marketplace",
+              "tutorials/ai-trading-agent",
+              "tutorials/plasma-app",
+              "tutorials/all-you-can-cache"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Use Cases",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "use-cases/overview",
+              "use-cases/dapps"
+            ]
+          },
+          {
+            "group": "Finance & Assets",
+            "pages": [
+              "use-cases/defi",
+              "use-cases/nft",
+              "use-cases/stablecoins",
+              "use-cases/payments",
+              "use-cases/real-world-assets",
+              "use-cases/prediction-markets"
+            ]
+          },
+          {
+            "group": "Organizations & Governance",
+            "pages": [
+              "use-cases/dao",
+              "use-cases/governance"
+            ]
+          },
+          {
+            "group": "Identity & Privacy",
+            "pages": [
+              "use-cases/decentralized-identity",
+              "use-cases/privacy"
+            ]
+          },
+          {
+            "group": "Emerging Use Cases",
+            "pages": [
+              "use-cases/gaming",
+              "use-cases/desci",
+              "use-cases/refi",
+              "use-cases/ai-agents"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "resources/wallets",
+              "resources/get-eth",
+              "resources/exchanges"
+            ]
+          },
+          {
+            "group": "Node Operation",
+            "pages": [
+              "resources/run-a-node",
+              "resources/staking",
+              "resources/solo-staking",
+              "resources/staking-as-service",
+              "resources/pooled-staking"
+            ]
+          },
+          {
+            "group": "Layer 2 Networks",
+            "pages": [
+              "resources/layer-2-overview",
+              "resources/layer-2-onboarding"
+            ]
+          },
+          {
+            "group": "Additional Resources",
+            "pages": [
+              "resources/glossary",
+              "resources/roadmap",
+              "resources/energy-consumption",
+              "resources/security"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Community",
+        "groups": [
+          {
+            "group": "Get Involved",
+            "pages": [
+              "community/overview",
+              "community/online-communities",
+              "community/events",
+              "community/grants",
+              "community/support"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "contributing/overview",
+              "contributing/content-resources",
+              "contributing/design-principles",
+              "contributing/style-guide",
+              "contributing/adding-products",
+              "contributing/adding-developer-tools"
+            ]
+          },
+          {
+            "group": "Translation Program",
+            "pages": [
+              "translation/overview",
+              "translation/mission-and-vision",
+              "translation/how-to-translate",
+              "translation/translators-guide",
+              "translation/faq"
+            ]
+          },
+          {
+            "group": "Design & Development",
+            "pages": [
+              "contributing/design-system",
+              "contributing/storybook",
+              "contributing/ab-testing",
+              "contributing/code-conventions"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Next.js 14 App Router with SSG/SSR",
+    "60+ language internationalization via Crowdin",
+    "Shadcn/ui component library with Radix UI",
+    "MDX content processing with next-mdx-remote",
+    "Wagmi/Viem Ethereum blockchain integration",
+    "Storybook component development and testing",
+    "Tailwind CSS with custom design system",
+    "A/B testing with Matomo integration",
+    "Algolia-powered site search",
+    "Comprehensive developer documentation"
+  ],
+  "publicApiSurface": [
+    "React Components: 60+ reusable UI components",
+    "Layout Components: Docs, Tutorial, Static page layouts",
+    "Custom Hooks: useTranslation, useLocale, useMatomo",
+    "MDX Components: Enhanced markdown rendering",
+    "Data APIs: Wallets, Networks, Chains, Staking products",
+    "Navigation API: buildNavigation, translationRegistry",
+    "Utility Functions: cn (className merger), relativePath",
+    "A/B Testing API: ABTestWrapper, variant assignment",
+    "Content API: Gray-matter frontmatter parsing",
+    "Blockchain Integration: RainbowKit wallet connection"
+  ]
+}
